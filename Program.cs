@@ -4,9 +4,9 @@ namespace CSharpPracticum;
 
 internal class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
-        MenuRunner runner = new();
+        var runner = new MenuRunner();
         runner.Start();
     }
 }
