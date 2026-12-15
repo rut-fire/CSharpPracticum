@@ -10,7 +10,20 @@ public class MenuRunner
     // Список заданий Первого Уровня (сюда просто добавляем новые задания через запятую)
     private readonly List<ITask> _level1Tasks = new()
     {
-        new Task01_HelloWorld()
+        new Task01_HelloWorld(),
+        new Task02_Type(),
+        new Task03_Calculate(),
+        new Task04_Even(),
+        new Task05_Multiplier(),
+        new Task06_Sum(),
+        new Task07_String(),
+        new Task08_FizzBuzz(),
+        new Task09_Arrays(),
+        new Task10_Sort(),
+        new Task11_Diagnol(),
+        new Task12_Palindrom(),
+        new Task13_Dictionary(),
+        new Task14_Age()
     };
 
     private readonly List<ITask> _level2Tasks = new();
